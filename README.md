@@ -16,12 +16,14 @@ Ketik `/rahmatdanilanimasi` di chat baru. Claude langsung mengirim 3 langkah:
 3. Jawab pertanyaan singkat bila ada (durasi, tokoh, nama kanal).
 
 ## Yang dibutuhkan
-- Claude dengan kemampuan membuat file dan menjalankan kode.
-- Chrome yang terhubung ke Claude, dan akun Google yang sudah login. Suara dibuat gratis di Google AI Studio.
+- Akun Claude. Akun Free cukup: skill dan pembuatan file tersedia di Free. Pastikan "Code execution and file creation" menyala di Settings, Capabilities.
+- Akun Google (gratis) untuk membuat suara di Google AI Studio.
+- Akun Free: suara dibuat sendiri di Google AI Studio, lalu file suara dikirim ke Claude. Akun berbayar dengan Chrome terhubung: Claude yang membuat suaranya.
+- Jatah gratis terbatas. Video dibuat pendek (45 sampai 75 detik) supaya jatah cukup.
 
 ## Isi paket
 - `rahmatdanilanimasi/SKILL.md`: pintu masuk dan alur 3 langkah
-- `rahmatdanilanimasi/references/`: aturan, karakter, pola cerita, suara, animasi (isi sama dengan skill asli)
+- `rahmatdanilanimasi/references/`: aturan, karakter, pola cerita, suara, animasi (isi sama dengan skill asli), dan mode gratis
 - `rahmatdanilanimasi/assets/lembar-pilihan-karakter.jpg`: lembar pilihan 3 set karakter
 
 Video yang dibuat memakai suara AI dan animasi buatan komputer. Beri keterangan "dibuat dengan bantuan AI" saat mengunggahnya.
