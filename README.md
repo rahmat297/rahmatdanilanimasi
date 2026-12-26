@@ -19,7 +19,7 @@ Ketik `/rahmatdanilanimasi` di chat baru. Claude langsung mengirim 3 langkah:
 - Akun Claude. Akun Free cukup: skill dan pembuatan file tersedia di Free. Pastikan "Code execution and file creation" menyala di Settings, Capabilities.
 - Akun Google (gratis) untuk membuat suara di Google AI Studio.
 - Akun Free: suara dibuat sendiri di Google AI Studio, lalu file suara dikirim ke Claude. Akun berbayar dengan Chrome terhubung: Claude yang membuat suaranya.
-- Jatah gratis terbatas. Video dibuat pendek (45 sampai 75 detik) supaya jatah cukup.
+- Jatah gratis terbatas. Video dimulai pendek (45 sampai 90 detik) supaya jatah cukup. Kalau jatah habis, lanjutkan nanti di chat yang sama.
 
 ## Isi paket
 - `rahmatdanilanimasi/SKILL.md`: pintu masuk dan alur 3 langkah
